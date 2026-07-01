@@ -34,7 +34,7 @@ Get it running on your system in less than 10 seconds. Just copy and paste this 
 
 ```bash
 # Clone the repository and enter the directory
-git clone [https://github.com/arsalanjamal993/nautilus-open-in-vscode.git](https://github.com/arsalanjamal993/nautilus-open-in-vscode.git)
+git clone https://github.com/arsalanjamal993/Gnome-Nautilus-Open-In-Vscode.git
 cd nautilus-open-in-vscode
 
 # Run the automated setup script
