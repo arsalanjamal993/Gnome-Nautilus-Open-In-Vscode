@@ -1,57 +1,44 @@
-# OpenInVSCode
+# 🚀 OpenInVSCode
 
-Simple Python script to quickly open folders in Visual Studio Code directly from the Nautilus (GNOME Files) right-click context menu. It supports both native binaries (`code`/`codium`) and the official Flatpak package installation.
+[![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](https://www.gnu.org/licenses/gpl-3.0)
+[![Platform: GNOME](https://img.shields.io/badge/Platform-GNOME%20Nautilus-orange.svg)]()
+[![Language: Python](https://img.shields.io/badge/Language-Python-yellow.svg)]()
 
-## Dependencies
+Tired of opening your terminal just to type `code .` every single time you navigate to a project directory? **OpenInVSCode** fixes this by seamlessly bringing the clean, Windows-style **"Open in VS Code"** right-click context menu straight into your Linux file manager.
 
-This extension requires `nautilus-python` (or `python-nautilus` depending on your package manager).
+---
 
-### Ubuntu / Debian
+## 🔥 Features
+
+* **🧠 Smart Context Awareness** – Right-click directly on any folder icon *or* anywhere on the empty workspace background inside a directory to launch your editor instantly.
+* **🔍 Dynamic Executable Search** – Automatically detects native `code` binaries, `codium`, or dynamically falls back to the official Flatpak environment (`com.visualstudio.code`) without manual configuration.
+* **⚡ Zero Overhead** – Built entirely in pure Python using native `nautilus-python` bindings. Minimalistic, fast, and completely lightweight.
+
+---
+
+## 📦 System Dependencies
+
+Before running the installer, install the `nautilus-python` extension framework for your specific package manager:
+
+| Distribution | Package Manager Command |
+| :--- | :--- |
+| 🌍 **Ubuntu / Debian** | `sudo apt install python3-nautilus` |
+| 🎩 **Fedora** | `sudo dnf install nautilus-python` |
+| 🦅 **Arch Linux** | `sudo pacman -S python-nautilus` |
+
+---
+
+## 🛠️ Instant Installation
+
+Get it running on your system in less than 10 seconds. Just copy and paste this command block into your terminal:
 
 ```bash
-sudo apt install python3-nautilus
-
-```
-
-### Fedora
-
-```bash
-sudo dnf install nautilus-python
-
-```
-
-### Arch Linux
-
-```bash
-sudo pacman -S python-nautilus
-
-```
-
-## Installation
-
-1. Clone this repository:
-
-```bash
-git clone https://github.com/arsalanjamal993/nautilus-open-in-vscode.git
+# Clone the repository and enter the directory
+git clone [https://github.com/arsalanjamal993/nautilus-open-in-vscode.git](https://github.com/arsalanjamal993/nautilus-open-in-vscode.git)
 cd nautilus-open-in-vscode
 
-```
-
-2. Run the installation script:
-
-```bash
+# Run the automated setup script
 sudo ./install.sh
 
-```
-
-3. Restart Nautilus to apply the changes:
-
-```bash
+# Restart your file manager to apply changes instantly
 nautilus -q
-
-```
-
-## Features
-
-* **Smart Context Awareness:** Right-click on any folder icon or the empty background workspace inside a directory to open it in VS Code.
-* **Fallback Executable Search:** Automatically detects native `code` binaries, `codium`, and falls back to the official Flatpak environment string (`com.visualstudio.code`) dynamically.
