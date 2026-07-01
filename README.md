@@ -30,15 +30,18 @@ Before running the installer, install the `nautilus-python` extension framework 
 
 ## 🛠️ Instant Installation
 
-Get it running on your system in less than 10 seconds. Just copy and paste this command block into your terminal:
+Get it running on your system in less than 10 seconds. Copy and paste this command block into your terminal:
 
 ```bash
-# Clone the repository and enter the directory
-git clone [https://github.com/arsalanjamal993/Gnome-Nautilus-Open-In-Vscode.git](https://github.com/arsalanjamal993/Gnome-Nautilus-Open-In-Vscode.git)
+# 1. Clone the repository cleanly
+git clone https://github.com/arsalanjamal993/Gnome-Nautilus-Open-In-Vscode.git
+
+# 2. Change directory into the repository folder
 cd Gnome-Nautilus-Open-In-Vscode
 
-# Run the automated setup script
+# 3. Make the installation script executable and run it
+chmod +x install.sh
 sudo ./install.sh
 
-# Restart your file manager to apply changes instantly
+# 4. Restart your Nautilus file manager to apply changes
 nautilus -q
