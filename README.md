@@ -10,7 +10,7 @@ Tired of opening your terminal just to type `code .` every single time you navig
 
 ## 🔥 Features
 
-* **🧠 Smart Context Awareness** – Right-click directly on any folder icon *or* anywhere on the empty workspace background inside a directory to launch your editor instantly.
+* **🧠 Smart Context Awareness** – Right-click directly on any folder icon *or* anywhere on the empty background workspace inside a directory to launch your editor instantly.
 * **🔍 Dynamic Executable Search** – Automatically detects native `code` binaries, `codium`, or dynamically falls back to the official Flatpak environment (`com.visualstudio.code`) without manual configuration.
 * **⚡ Zero Overhead** – Built entirely in pure Python using native `nautilus-python` bindings. Minimalistic, fast, and completely lightweight.
 
@@ -34,8 +34,8 @@ Get it running on your system in less than 10 seconds. Just copy and paste this 
 
 ```bash
 # Clone the repository and enter the directory
-git clone https://github.com/arsalanjamal993/Gnome-Nautilus-Open-In-Vscode.git
-cd nautilus-open-in-vscode
+git clone [https://github.com/arsalanjamal993/Gnome-Nautilus-Open-In-Vscode.git](https://github.com/arsalanjamal993/Gnome-Nautilus-Open-In-Vscode.git)
+cd Gnome-Nautilus-Open-In-Vscode
 
 # Run the automated setup script
 sudo ./install.sh
